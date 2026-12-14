@@ -3,6 +3,7 @@
 **Free to use — start with [`ai-chat-template.md`](ai-chat-template.md) in this repository.**
 Tool page: https://matya1406-coder.github.io/free-tools/a-usable-workflow-for-saving-ai-conversa-9/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/a-usable-workflow-for-saving-ai-conversa-9/
 More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+Repository: https://github.com/matya1406-coder/save-ai-conversations-workflow
 
 > ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
 > مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
