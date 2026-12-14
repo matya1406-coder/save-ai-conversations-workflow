@@ -1,4 +1,13 @@
-# A usable workflow for saving AI conversations in Obsidian
+# Save AI Conversations in Obsidian — Workflow + Template
+
+**Free to use — start with [`ai-chat-template.md`](ai-chat-template.md) in this repository.**
+Tool page: https://matya1406-coder.github.io/free-tools/a-usable-workflow-for-saving-ai-conversa-9/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/a-usable-workflow-for-saving-ai-conversa-9/
+More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+
+> ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
+> مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
+
+---
 
 This is a first deliverable: a local formatter, a short operating guide, and a ready-to-copy note structure. The working formatter is embedded in `offer.html`; save that file and open it in a browser without an internet connection.
 
